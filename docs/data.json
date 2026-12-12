@@ -693,7 +693,11 @@
           "week": 5,
           "title": "稠密、稀疏与混合检索",
           "body": "已确认读完：“稠密嵌入”至“超越扁平文本”之前，包含稀疏检索、TF-IDF/BM25、混合检索及本范围实验说明。无需重复拆成两个学习日。未声明实跑实验。",
-          "record": null,
+          "record": {
+            "text": "已学习三种RAG的实现方式，稠密嵌入、稀疏嵌入、混合检索，主要是了解大模型是怎么从海量信息中找到相关对应的信息生成文档（服务于用户记忆/知识库）的。",
+            "date": "2026-12-07",
+            "updatedAt": "2026-12-08T06:49:06.634Z"
+          },
           "allocation": "阅读与例子75–105分钟，笔记15分钟",
           "done": true,
           "path": "01-学习计划/周任务/周任务安排W5.md",
@@ -706,9 +710,13 @@
           "week": 5,
           "title": "知识组织与结构化索引",
           "body": "下一阅读起点：“超越扁平文本：知识的组织与检索”。顺序读案例、结构化索引（RAPTOR/GraphRAG）、文件系统范式，在“知识应该如何更新”前停下。重点：零散片段为何不能保证全局统计和完整边界；层次、关系、目录分别提供什么帮助。实验只理解设计，无需部署。",
-          "record": null,
+          "record": {
+            "text": "学习超越扁平文本的两种检索方式，构建结构化索引和虚拟文件系统范式",
+            "date": "2026-12-08",
+            "updatedAt": "2026-12-08T20:51:05.110Z"
+          },
           "allocation": "阅读与例子75–105分钟，笔记15分钟",
-          "done": false,
+          "done": true,
           "path": "01-学习计划/周任务/周任务安排W5.md",
           "note": "04-章节笔记/第03章-用户记忆和知识库-笔记.md",
           "anchor": "D6 · 知识组织与结构化索引"
@@ -719,9 +727,13 @@
           "week": 5,
           "title": "知识更新与Agentic RAG",
           "body": "阅读：“知识应该如何更新”至“RAG技巧：上下文感知检索”之前。依次覆盖增量更新、定期整理、智能体化RAG及记忆应用。用同一个问题比较固定检索管道和模型主动多轮检索；实验3-8、3-9只读设计，不默认运行。",
-          "record": null,
+          "record": {
+            "text": "知识更新的两种：冲突触发增量、定期触发全量，都采用提议者-审核者模式。Agentic RAG和传统RAG的区别，可以利用Agentic RAG构建用户知识库，实现Agent自主迭代查阅、更新用户知识库的能力。",
+            "date": "2026-12-10",
+            "updatedAt": "2026-12-10T20:29:30.636Z"
+          },
           "allocation": "阅读与例子75–105分钟，笔记15分钟",
-          "done": false,
+          "done": true,
           "path": "01-学习计划/周任务/周任务安排W5.md",
           "note": "04-章节笔记/第03章-用户记忆和知识库-笔记.md",
           "anchor": "D7 · 知识更新与Agentic RAG"
@@ -771,7 +783,7 @@
           "body": "阅读：“RAG技巧：上下文感知检索”至“从数据集中提取深度知识”之前，包含实验3-10、3-11说明。重点：为孤立分块补充来源、对象和时间背景；区分检索前补背景与回答时提供上下文。",
           "record": null,
           "allocation": "阅读与例子75–105分钟，笔记15分钟",
-          "done": false,
+          "done": true,
           "path": "01-学习计划/周任务/周任务安排W6.md",
           "note": "04-章节笔记/第03章-用户记忆和知识库-笔记.md",
           "anchor": "D1 · 上下文感知检索"
@@ -2638,11 +2650,11 @@
       "date": "",
       "minutes": 0,
       "timeKnown": false,
-      "done": false,
+      "done": true,
       "studyDay": "W5D6",
       "week": 5,
       "publish": false,
-      "summary": "W5D6 · 待完成",
+      "summary": "W5D6 · 已完成",
       "understanding": "",
       "blocker": "",
       "next": "",
@@ -2653,11 +2665,11 @@
       "date": "",
       "minutes": 0,
       "timeKnown": false,
-      "done": false,
+      "done": true,
       "studyDay": "W5D7",
       "week": 5,
       "publish": false,
-      "summary": "W5D7 · 待完成",
+      "summary": "W5D7 · 已完成",
       "understanding": "",
       "blocker": "",
       "next": "",
@@ -2668,11 +2680,11 @@
       "date": "",
       "minutes": 0,
       "timeKnown": false,
-      "done": false,
+      "done": true,
       "studyDay": "W6D1",
       "week": 6,
       "publish": false,
-      "summary": "W6D1 · 待完成",
+      "summary": "W6D1 · 已完成",
       "understanding": "",
       "blocker": "",
       "next": "",
@@ -3873,5 +3885,5 @@
       }
     ]
   },
-  "updated": "2026年12月7日 22:42"
+  "updated": "2026年12月11日 23:11"
 }
